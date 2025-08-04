@@ -1,8 +1,8 @@
 <h2 align="center">Hi 👋, I'm Sansriti Kumari</h2>
 <h4 align="center">✨ BTech CSE | Learning Web Dev, DSA, and Building my Digital Identity 🚀</h4>
 
-<p align="center">
-  <a href="https://kumari-sansriti.github.io/portfolio/" target="_blank">🌐 My Portfolio</a> •
+<p align="center">   
+<a href="https://github.com/sansriti26-del/my-portfolio/" target="_blank">🌐 My Portfolio</a> •
   <a href="https://www.instagram.com/kumari.sansriti" target="_blank">📸 Instagram</a> •
   <a href="mailto:sansritikumari26@gmail.com">📧 Contact Me</a>
 </p>
